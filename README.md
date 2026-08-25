@@ -23,7 +23,7 @@ npm run dev   # http://localhost:3008 (port 3000 often busy on this machine)
 npm run build
 npm run verify:calldata   # prints tap/checkIn calldata + builder suffix
 ```
-
+xx
 ## Smart contract
 
 Deploy `contracts/GruzGame08Onchain.sol` on **Base Mainnet** via Remix (see contract file). Then set `NEXT_PUBLIC_GRUZGAME08_CONTRACT_ADDRESS`.
