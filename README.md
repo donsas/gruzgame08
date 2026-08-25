@@ -1,4 +1,4 @@
-# Medieval Donkey Tap (gruzgame08)
+# Medieval Donkey Tap (gruzgame08)2
 
 Base mini app — tap the donkey, batch onchain `tap`, paid `checkIn` every 2 minutes, local leaderboard.
 
