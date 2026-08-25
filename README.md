@@ -1,7 +1,7 @@
 # Medieval Donkey Tap (gruzgame08)
 
 Base mini app — tap the donkey, batch onchain `tap`, paid `checkIn` every 2 minutes, local leaderboard.
-
+dv
 ## Env (Vercel / `.env.local`)
 
 | Variable | Required | Notes |
