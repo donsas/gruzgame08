@@ -2,7 +2,7 @@
 
 Base mini app — tap the donkey, batch onchain `tap`, paid `checkIn` every 2 minutes, local leaderboard.
 
-## Env (Vercel / `.env.local`)
+## Env (Vercel / `.env.local`)ss
 
 | Variable | Required | Notes |
 |----------|----------|--------|
